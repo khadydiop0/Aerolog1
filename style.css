@@ -1,39 +1,72 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: Arial, sans-serif; display: flex; min-height: 100vh; }
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
 
-/* Sidebar */
-.sidebar {
-  width: 200px;
-  background: teal;
-  color: white;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
+h1 {
+    text-align: center;
+    color: #38bdf8;
 }
-.sidebar h2 { margin-bottom: 20px; font-size: 20px; }
-.sidebar button {
-  background: transparent;
-  border: none;
-  color: white;
-  padding: 10px 0;
-  text-align: left;
-  cursor: pointer;
-  font-size: 16px;
-  transition: 0.3s;
-}
-.sidebar button:hover { color: #ffeb3b; }
 
-/* Content */
-.content {
-  flex: 1;
-  padding: 30px;
-  background: #f5f5f5;
+.container {
+    max-width: 800px;
+    margin: auto;
 }
-section { display: none; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-h2 { margin-bottom: 15px; color: teal; }
-input, select, button { padding: 8px; margin: 5px; border-radius: 4px; border: 1px solid #ccc; }
-button.action { background: teal; color: white; border: none; cursor: pointer; transition: 0.3s; }
-button.action:hover { background: darkcyan; }
-ul { list-style: none; padding: 0; }
-li { background: #eee; margin: 3px 0; padding: 5px; border-radius: 4px; }
-p { font-weight: bold; margin-top: 10px; }
+
+form {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+}
+
+input {
+    background: #334155;
+    color: white;
+}
+
+button {
+    background: #38bdf8;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #334155;
+}
+
+.total {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: right;
+    color: #38bdf8;
+}
